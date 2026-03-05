@@ -32,3 +32,26 @@
     display: flex;
     gap: 1rem;
 }
+/*sidebar style*/
+.sidebar{
+    grid-area: sidebar;
+    background: navy;
+    padding: 1 rem;
+}
+
+.sidebar nav{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.sidebar a{
+    color: white;
+    text-decoration: none;
+    padding: 2rem 1rem;
+    border-radius: 5px;
+}
+.sidebar a:hover{
+    background: grey;
+}
