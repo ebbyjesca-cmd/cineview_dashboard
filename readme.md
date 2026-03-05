@@ -1,2 +1,5 @@
 #Cineview Dashboard
 A complex UI that uses Box Model for spacing, Flexbox for navigation and alignment, and CSS Grid for the main content display
+#Design note
+Grid was used for the main dashboard layoud because it is good for creating large two-dimensional page structures. the dashboard requires specific areas such as the header, sidebar and content region and CSS grid allows these section to be arranged clearly using grid templete areas.
+Flexbox was used in the header and sidebar because it is better suited for aligning items within a single row or column. In the top navigation bar, flexbox makes it easy to separate the logo from the user controls usinf justify-content: space-between. In the sidebar, flexbox allows navigation links to stack vertically using flex direction: column while keeping them centered with align-items: center.

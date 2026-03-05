@@ -37,6 +37,8 @@
     grid-area: sidebar;
     background: navy;
     padding: 1 rem;
+    display: flex;
+    justify-content: center;
 }
 
 .sidebar nav{
@@ -80,7 +82,7 @@
     font-weight: bold;
 
 }
-
+/*centered empty state*/
 .empty-state{
     display: flex;
     justify-content: center;
