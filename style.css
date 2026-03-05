@@ -55,3 +55,28 @@
 .sidebar a:hover{
     background: grey;
 }
+
+/*content area style*/
+.content-area{
+    grid-area: content;
+    padding: 1rem;
+    background: white;
+}
+
+.movie-grid{
+    display: grid;
+    grid-templete-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.movie-card{
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid;
+    margin: 2rem;
+    background: aliceblue;
+    text-align: center;
+    font-weight: bold;
+
+}
