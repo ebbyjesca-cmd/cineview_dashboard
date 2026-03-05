@@ -6,7 +6,7 @@
 /*grid layout*/
 .dashboard-wrapper{
     display: grid;
-    grid-template-columns: 250px 1fr;
+    grid-template-columns: 150px 1fr;
     grid-template-rows: 70px 1fr;
     grid-template-areas: "header header"
                         "sidebar content";
@@ -65,7 +65,7 @@
 
 .movie-grid{
     display: grid;
-    grid-templete-columns: repeat(auto-fit, minmax(200px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
     gap: 1rem;
     margin-top: 1rem;
 }
@@ -79,4 +79,13 @@
     text-align: center;
     font-weight: bold;
 
+}
+
+.empty-state{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    color: grey;
+    
 }
